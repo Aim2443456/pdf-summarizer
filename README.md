@@ -10,7 +10,7 @@ structured bullet-point summary instantly.
 ## Screenshots
 
 **Main Interface**
-![PDF Summarizer](screenshot.png)
+![PDF-Summarizer](PDF-Summarizer.png)
 
 ## Features
 
